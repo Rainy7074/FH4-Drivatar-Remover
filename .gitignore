@@ -1,0 +1,33 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+.vs/
+*.code-workspace
+
+# Build intermediates
+*.o
+*.obj
+*.lib
+*.exp
+*.ilk
+*.pdb
+*.7z.exe
+
+# Runtime logs, local test output and generated archives
+*.log
+*.zip
+*.7z
+tests/smoke/
+tests/warncheck/
+backups/
+_tooling/
+
+# Never commit secrets
+.env
+.env.*
+*.pem
+*.key
+id_rsa*

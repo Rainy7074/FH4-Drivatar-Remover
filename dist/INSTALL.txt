@@ -1,0 +1,17 @@
+FH4 Drivatar Remover v2.0.0 — 安装说明
+
+本 Mod 专用于《极限竞速：地平线4》单人模式，可删除单人自由漫游中的所有人机车辆
+（Drivatar，即带玩家名/等级标识的人机车辆），不包括 NPC 车辆（普通环境交通）。
+
+1. 退出游戏。
+2. 把此文件夹里的 dinput8.dll 和 FH4Mods 文件夹复制到 ForzaHorizon4 目录（与 ForzaHorizon4.exe 同级）。
+   已有 FH4Mods 就合并。
+3. 正常从 Steam 启动游戏，进入离线单人自由漫游。无需打开任何 exe。
+4. 确认生效：FH4Mods\FH4DrivatarControl\FH4DrivatarControl.log 中应出现
+   “已应用 (自动): MinDrivatarsForFreeroam=0, MaxDrivatarsToAcquire=0”。
+5. 游戏内按 F9 可临时开关；默认 StartEnabled=1。
+6. 卸载：退出游戏后删除 FH4Mods\FH4DrivatarControl 和游戏根目录的 dinput8.dll。
+   若还有其他 Mod 使用 dinput8.dll，不要删加载器，只删自己的子文件夹。
+
+仅支持 Steam 版 1.478.564.0；仅限离线单人自由漫游使用。不要覆盖已有的其他 dinput8.dll。
+完整说明见项目根目录 README.md 与 FH4Mods\FH4DrivatarControl\README.md。
